@@ -1,6 +1,1 @@
-{
-    "url":  "https://github.com/ZXV1081/mcsl-update/releases/download/v1798375415/app-release.apk",
-    "versionCode":  1798375415,
-    "versionName":  "1.1 (27.12.2026 15:43)",
-    "notes":  "Первая версия с системой обновлений. Приложение само предложит установить новые версии, серверы и файлы сохраняются."
-}
+{"versionCode":1798375415,"versionName":"1.1 (27.12.2026 15:43)","url":"https://github.com/ZXV1081/mcsl-update/releases/download/v1798375415/app-release.apk","notes":"Первая версия с системой обновлений. Приложение само предложит установить новые версии, серверы и файлы сохраняются."}
